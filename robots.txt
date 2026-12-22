@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rxlogix.com/sitemap.xml
